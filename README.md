@@ -4,7 +4,7 @@
   
 - 👀 I’m interested in the technology and computing.
   
-- 🌱 I’m currently learning computer science and more.
+- 🌱 I’m currently learning computer science, python and more.
   
 - 💞️ I’m looking to create projects/collaborations for translating software, apps, websites, games, etc.
   
